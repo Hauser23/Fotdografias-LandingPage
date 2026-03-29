@@ -1,0 +1,123 @@
+div.jumbotron.carousel-hero {
+  color: #fff;
+  text-align: center;
+  padding-top: 100px;
+  padding-bottom: 100px;
+  margin-bottom: 0;
+  /*background: url("../../assets/img/IMG_9242.jpg") center / cover no-repeat, rgb(0,0,0);*/
+  border-radius: 0px;
+  border-top-left-radius: 0px;
+  border-top-right-radius: 0px;
+  border-bottom-right-radius: 0px;
+  border-bottom-left-radius: 0px;
+  border: 0px none rgba(179,17,17,0) ;
+  transform: scale(1.02);
+}
+
+div.jumbotron.hero-nature {
+  height: 100%;
+  z-index: 2;
+  border-width: 0px;
+  color: rgba(255,250,250,0);
+  border-radius: 0px;
+  /*width: 50vw;*/
+  --bs-body-bg: rgba(255,255,255,0);
+  /*padding: 0px;*/
+  /*padding-top: 0px;*/
+  /*padding-right: 0px;*/
+  /*padding-left: 0px;*/
+  padding-bottom: 48px;
+}
+
+h1.hero-title, h2.hero-title, h3.hero-title {
+  text-shadow: 0 3px 3px rgba(0,0,0,0.4);
+  color: #fff;
+  font-family: 'Libre Baskerville', serif;
+  font-size: 35px;
+  /*width: 459.906px;*/
+  line-height: 48px;
+}
+
+p.hero-subtitle {
+  color: #c3c3c3;
+  padding: 0;
+  margin: 0;
+  font-size: 15px;
+  width: auto;
+  font-family: 'Libre Baskerville', serif;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  text-align: left;
+}
+
+.hero-button {
+  background: var(--bs-border-color-translucent);
+}
+
+.hero-button {
+  font-family: 'Libre Baskerville', serif;
+}
+
+#title-about {
+  color: rgb(255,255,255);
+  width: 100%;
+  font-family: 'Libre Baskerville', serif;
+  font-size: 29.772px;
+}
+
+@media (max-width: 576px) {
+  .container-section {
+    padding: 80px;
+    color: var(--bs-dark);
+  }
+}
+
+.line-title {
+  width: 145px;
+  height: 6px;
+  background: #da1914;
+}
+
+.container-text {
+  color: rgb(255,255,255);
+  font-family: 'Libre Baskerville', serif;
+  width: 100%;
+  height: 100%;
+  margin: 17px 0;
+  padding: 0;
+}
+
+.price-text {
+  font-size: 25px;
+}
+
+.container-button {
+  gap: 10px;
+  position: static;
+  z-index: 999;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+}
+
+.container-price-5 {
+  width: 100%;
+  height: 183%;
+  max-width: 1200px;
+}
+
+.post-pack {
+  text-align: center;
+  padding: 40px 0;
+  font-size: 18px;
+  max-width: 1000px;
+}
+
+#btn-contact {
+  padding: 14px 57px;
+}
+
+#name-message {
+  height: 185px;
+}
+
