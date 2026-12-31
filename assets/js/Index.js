@@ -1,28 +1,5 @@
 document.addEventListener("DOMContentLoaded", function() {
        
-   var url = "https://getform.io/thank-you?id=16f1dab7-4c4b-4d3e-bfdc-3e9ffc0c252d";
-
-
-// Función para obtener el dominio principal de una URL
-function obtenerDominio(url) {
-  return new URL(url).hostname;
-}
-
-// Función para resetear el formulario
-function resetearFormulario() {
-  var paginaReferencia = document.referrer;
-  var dominioVerificar = "getform.io";
-
-  var dominioReferencia = obtenerDominio(paginaReferencia);
-
-  if (dominioReferencia == dominioVerificar) {
-    // Resetear el formulario si el usuario viene del dominio especificado
-     document.getElementById('name-contact').value = "";
-     document.getElementById('name-email').value = "";
-     document.getElementById('name-message').value = "";
-  } 
-}     
-        
    var swiper = new Swiper('.swiper-price', {
     spaceBetween: 20,
     slidesPerView: 3,           
@@ -111,24 +88,4 @@ window.onscroll = () => {
     });
 };
 
-
-// Obtener la URL completa de la página actual
-var paginaReferencia = "https://getform.io/thank-you?id=16f1dab7-4c4b-4d3e-bfdc-3e9ffc0c252d";
-
-// Obtener el nombre de la página sin la extensión ni la ruta
-var nombrePagina = paginaReferencia.split('/').pop().split('.')[0];
-
-// Palabra a buscar en el nombre de la página
-var palabraBuscada = 'getform';
-
-// Verificar si el nombre de la página contiene la palabra buscada
-if (nombrePagina.includes(palabraBuscada)) {
-}
-
-
-else{
-  document.getElementById('name-contact').value = "";
-  document.getElementById('name-email').value = "";
-  document.getElementById('name-message').value = "";
-} 
 
