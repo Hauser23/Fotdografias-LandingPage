@@ -1,25 +1,28 @@
-﻿# Fotdografias
-Fotdografías es una landing page enfocada en la promoción de servicios de fotografía canina. El objetivo del proyecto es presentar de forma clara los servicios ofrecidos, exhibir una galería de trabajos y facilitar el contacto con potenciales clientes.
+# Fotdografias
 
-Este proyecto fue desarrollado como parte de un ejercicio práctico de diseño UX/UI, abordando desde la definición de estructura hasta la implementación visual.
+Landing page para presentar servicios de fotografía de mascotas, mostrar una galería de trabajos y facilitar el contacto. El proyecto se desarrolló como ejercicio de diseño UX/UI, desde los wireframes y la identidad visual hasta la implementación.
 
-🎯 Objetivos
-Mostrar servicios de fotografía de mascotas
-Destacar trabajos a través de una galería visual
-Optimizar la experiencia de contacto para usuarios interesados
+## Sitio
+La página reúne inicio, presentación, galería, precios, preguntas frecuentes y contacto. Incluye un carrusel de portada, navegación adaptable y una galería con vista ampliada.
 
-🧩 Proceso de diseño
-Creación de wireframes para definir la estructura
-Rediseño de identidad visual (logotipo)
-Desarrollo de interfaz enfocada en simplicidad y claridad
+El formulario de contacto conserva su diseño, pero el envío está desactivado en esta versión.
 
-🛠️ Tecnologías utilizadas
-Bootstrap Studio
-HTML / CSS
-Adobe Photoshop
-Adobe Illustrator
+## Desarrollo
+El sitio fue creado en Bootstrap Studio y está compuesto por HTML, CSS y JavaScript. Bootstrap aporta la estructura adaptable y componentes como la navegación y el carrusel. Se integran Swiper, baguetteBox, AOS y animate.css para el carrusel de precios, la galería y las animaciones.
 
-📚 Aprendizajes
-Levantamiento de requerimientos con cliente
-Organización de contenido en una landing page
-Toma de decisiones en diseño visual y estructura
+| Dato | Valor |
+| --- | --- |
+| Tipo | Landing page estática |
+| Herramienta | Bootstrap Studio |
+| Lenguajes | HTML, CSS y JavaScript |
+| Formulario | Visual; envío desactivado |
+
+Algunas fuentes y bibliotecas se cargan desde servicios externos, por lo que requieren conexión a internet. Para el diseño visual se usaron Adobe Photoshop y Adobe Illustrator.
+
+## Estructura
+`index.html` contiene la página. `assets/bootstrap/` reúne Bootstrap; `assets/css/` y `assets/js/` contienen estilos e interacciones; `assets/img/` y `assets/fonts/` guardan imágenes, iconos y fuentes.
+
+El repositorio también incluye `sitemap.xml` y un `.htaccess` con configuración para servidores Apache.
+
+## Uso local
+Descarga o clona el repositorio y abre `index.html` en un navegador. No se requiere un proceso de compilación para visualizar la página. El formulario no envía mensajes sin volver a configurar su funcionalidad.
